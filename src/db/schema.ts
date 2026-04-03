@@ -3,7 +3,7 @@ import { boolean, text, timestamp } from "drizzle-orm/pg-core";
 import { pgTable, uuid, varchar } from "drizzle-orm/pg-core";
 import { time } from "node:console";
 
-export const users = pgTable("users", {
+export const usersTable = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
   firstName: varchar("first_name", { length: 45 }).notNull(),
   lastName: varchar("last_name", { length: 45 }).notNull(),
